@@ -9,19 +9,19 @@
 
 module.exports = {
   "MODENA PLAY 2023": {
-    tour: "Villainous Italia Tour",
+    tour: "Bigger and Badder Tour",
   },
   "ROMA LUDICO 2023": {
-    tour: "Villainous Italia Tour",
+    tour: "Bigger and Badder Tour",
   },
   "LUCCA COMICS 2023": {
-    tour: "Villainous Italia Tour",
+    tour: "Bigger and Badder Tour",
   },
   "MILANO GAMES WEEK 2023": {
-    tour: "Villainous Italia Tour",
+    tour: "Bigger and Badder Tour",
   },
   "VILLAINOUS BEFORE CHRISTMAS 2023": {
-    tour: "Villainous Italia Tour",
+    tour: "Bigger and Badder Tour",
   },
 
   "GOOD TO BE BAD TOUR ROMA APERTURA 2024": {

@@ -73,7 +73,7 @@ I risultati vengono mantenuti come numeri oppure `NP`.
 
 Attualmente sono configurati i quattro tour usati dalla Hall of Fame:
 
-- 2023 → `Villainous Italia Tour`
+- 2023 → `Bigger and Badder Tour`
 - 2024 → `Good to Be Bad Tour`
 - 2025 → `Bad to the Bone Tour`
 - 2026 → `The Bad Side Tour`
