@@ -91,4 +91,7 @@ module.exports = {
   "THE BAD SIDE TOUR MONSUMMANO 2026": {
     tour: "The Bad Side Tour",
   },
+  "THE BAD SIDE TOUR ROMA NATALE 2026": {
+    tour: "The Bad Side Tour",
+  },
 };
